@@ -4,9 +4,9 @@
 
 ![Sharp G(n,m) Domination Threshold at m = n^{5/4} and Vizing's Conjecture Down to n^{-4/5+ε}](assets/social-preview.png)
 
-In random graphs, the domination number $\gamma(H)$ exhibits a sharp staircase of concentration thresholds governed by successive global graph statistics. Conditioning on no global statistics gives two-point concentration of $\gamma(G(n,p))$ down to $p \ge (\ln n)^3 n^{-2/3}$ (Bohman, Warnke, and Zhu, 2024), matching the regime where Chen (2026) proved Vizing's conjecture $\gamma(G \square H) \ge \gamma(G)\gamma(H)$ for all finite $G$. Conditioning on the edge count $m$ pushed both theorems to $m \ge n^{5/4}(\ln n)^3$ ($p \ge (\ln n)^3 n^{-3/4}$).
+A dominating set is the smallest group of nodes in a network that touches every other node. In a random network, how tightly that minimum size concentrates depends on which global counts are held fixed, and that tightness in turn unlocks Vizing's 1968 product conjecture for the network against every finite graph. Earlier work pinned down two-value concentration down to edge density around $n^{-2/3}$ with no fixed counts (Bohman, Warnke, and Zhu, 2024; Chen, 2026) and around $n^{-3/4}$ when the total edge count is fixed.
 
-This 37-page manuscript proves that $m = n^{5/4}$ is not a proof-technique artifact but the true phase-transition exponent where two-point concentration of $\gamma(G(n,m))$ breaks down, driven by fluctuations of the empirical degree variance $S_2 = \sum_v (d_v - \bar{d})^2$. Conditioning further on the full degree sequence $D$ restores uniform two-point concentration down to the $4$-vertex path / degree-assortativity scale $p = n^{-4/5}$, which in turn extends Vizing's conjecture for $H \sim G(n,p)$ against every finite graph $G$ down a full further rung to $p \ge n^{-4/5+\varepsilon}$.
+This 37-page manuscript proves that the $n^{-3/4}$ density boundary (edge count $m = n^{5/4}$) is a real phase transition where fixing only the edge count stops working, because random swings in degree spread take over. Fixing the full list of node degrees restores uniform two-value concentration all the way down to the next threshold at $n^{-4/5}$, pushing Vizing's conjecture for random graphs a full rung deeper into the sparse regime.
 
 ## Main Results
 
