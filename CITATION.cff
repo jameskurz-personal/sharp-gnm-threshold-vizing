@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this manuscript, Python verification scripts, or Lean 4 formalization, please cite this work as below. Scripts, Lean 4 proofs, and CI are licensed under MIT (LICENSE); manuscript text, PDF, figures, and documentation are licensed under CC BY 4.0 (paper/LICENSE.md)."
+type: software
+title: "The Sharp G(n,m) Domination Concentration Threshold at m = n^{5/4} and Vizing's Conjecture Down to n^{-4/5+epsilon}"
+version: "1.0.0"
+date-released: "2026-12-30"
+authors:
+  - family-names: "Kurz"
+    given-names: "James"
+    affiliation: "Independent Researcher"
+    email: "james.kurz@gmail.com"
+    orcid: "https://orcid.org/0009-0005-1784-7675"
+abstract: >-
+  Proves that m = n^{5/4} is the sharp concentration threshold for the
+  domination number gamma(G(n, m)) up to a (ln n)^{3/2} factor: below
+  n^{5/4} (ln n)^{3/2} / tau(n), empirical degree-variance fluctuations
+  spread gamma(G(n, m)) smoothly across Omega(sqrt(R_2(m)) / (ln n)^2)
+  integers. Conditioning on the full degree sequence D eliminates all
+  star-level fluctuations and restores uniform two-point concentration of
+  gamma(G(n, D)) across n^{-4/5 + epsilon} <= p <= (ln n)^3 n^{-3/4}.
+  Combining degree-sequence concentration with a degree-moment expansion, a
+  bivariate conditional central limit theorem, edge sprinkling, and single-set
+  cover-free reception proves Vizing's conjecture gamma(G box H) >=
+  gamma(G) gamma(H) for H ~ G(n, p) simultaneously against every finite
+  graph G whp down to p >= n^{-4/5 + epsilon}. Includes five deterministic
+  Python verification scripts and a 7,541-line Lean 4.37.0 companion library
+  machine-checking 38 headline theorems under standard Lean axioms.
+keywords:
+  - random-graphs
+  - domination-number
+  - vizings-conjecture
+  - degree-sequence
+  - concentration-threshold
+  - central-limit-theorem
+  - lean4
+  - combinatorics
+repository-code: "https://github.com/jameskurz-personal/sharp-gnm-threshold-vizing"
+license: "MIT"
